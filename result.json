@@ -1,0 +1,210 @@
+{
+  "clients": [
+    {
+      "name": "Анна (рабочий)",
+      "phones": [
+        "+79160000001",
+        "+79165550000"
+      ],
+      "emails": [
+        "anna.work@corp.ru",
+        "anna@mail.ru"
+      ],
+      "amount": 1900,
+      "sources": [
+        "crm",
+        "erp"
+      ]
+    },
+    {
+      "name": "Гость 1",
+      "phones": [
+        "+79201110001"
+      ],
+      "emails": [],
+      "amount": 60,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Гость 2",
+      "phones": [
+        "+79201110002"
+      ],
+      "emails": [],
+      "amount": 70,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Гость 3",
+      "phones": [
+        "+79201110003"
+      ],
+      "emails": [],
+      "amount": 80,
+      "sources": [
+        "erp"
+      ]
+    },
+    {
+      "name": "Иван Петров (актуальн)",
+      "phones": [
+        "+79991234567"
+      ],
+      "emails": [
+        "ivan@x.ru"
+      ],
+      "amount": 1650,
+      "sources": [
+        "crm",
+        "erp"
+      ]
+    },
+    {
+      "name": "Мария Эрпова",
+      "phones": [
+        "+79990001122"
+      ],
+      "emails": [
+        "maria@erp.ru"
+      ],
+      "amount": 300,
+      "sources": [
+        "erp"
+      ]
+    },
+    {
+      "name": "Морозова Е.",
+      "phones": [
+        "+79267778899"
+      ],
+      "emails": [
+        "elena@x.ru"
+      ],
+      "amount": 1500,
+      "sources": [
+        "crm",
+        "erp"
+      ]
+    },
+    {
+      "name": "Олег Эрпов",
+      "phones": [],
+      "emails": [
+        "oleg@erp.ru"
+      ],
+      "amount": 450,
+      "sources": [
+        "erp"
+      ]
+    },
+    {
+      "name": "Павел Орлов",
+      "phones": [
+        "+79005551212"
+      ],
+      "emails": [
+        "pavel@x.ru"
+      ],
+      "amount": 500,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Пётр (CRM)",
+      "phones": [
+        "+79164455667"
+      ],
+      "emails": [
+        "petr@erp.ru"
+      ],
+      "amount": 1400,
+      "sources": [
+        "crm",
+        "erp"
+      ]
+    },
+    {
+      "name": "Сайтов Б.",
+      "phones": [
+        "+79031112233"
+      ],
+      "emails": [
+        "bob@site.ru"
+      ],
+      "amount": 1000,
+      "sources": [
+        "crm",
+        "erp"
+      ]
+    },
+    {
+      "name": "Сергей Зайцев",
+      "phones": [
+        "+79211112233"
+      ],
+      "emails": [
+        "sergey@x.ru"
+      ],
+      "amount": 250,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Сотрудник A",
+      "phones": [],
+      "emails": [
+        "worker.a@corp.ru"
+      ],
+      "amount": 110,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Сотрудник B",
+      "phones": [],
+      "emails": [
+        "worker.b@corp.ru"
+      ],
+      "amount": 120,
+      "sources": [
+        "crm"
+      ]
+    },
+    {
+      "name": "Сотрудник C",
+      "phones": [],
+      "emails": [
+        "worker.c@corp.ru"
+      ],
+      "amount": 130,
+      "sources": [
+        "erp"
+      ]
+    },
+    {
+      "name": "Сотрудник D",
+      "phones": [],
+      "emails": [
+        "worker.d@corp.ru"
+      ],
+      "amount": 140,
+      "sources": [
+        "erp"
+      ]
+    }
+  ],
+  "stats": {
+    "crm_fetched": 17,
+    "erp_fetched": 11,
+    "records_dropped": 5,
+    "duplicates_merged": 7,
+    "unique_clients": 16
+  }
+}
